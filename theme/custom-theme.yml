@@ -1,0 +1,25 @@
+extends: default
+role:
+  left:
+    align: left
+  center:
+    align: center
+  right:
+    align: right
+page:
+  margin: [0.5in, 0.5in, 0.5in, 0.5in]
+base:
+  line_height: 1.15
+heading:
+  margin_top: 0in
+  margin_bottom: 0.05in
+  h2:
+    align: center
+table:
+  cell_padding: 0
+  margin_bottom: 0in
+prose:
+  margin_bottom: 0.0in
+list:
+  margin_bottom: 0.0in
+  item_spacing: 0.02in
