@@ -8,6 +8,8 @@ Arthur Taft <arthurtaft656@gmail.com>
 [.center]
 Mobile: Available Upon Request • mailto:arthurtaft656@gmail.com[Email] • https://www.linkedin.com/in/arthur-taft[LinkedIn] • https://github.com/arthur-taft[GitHub]
 
+'''
+
 === Education
 
 [cols="<,>", frame=none, grid=none]
@@ -20,8 +22,18 @@ Mobile: Available Upon Request • mailto:arthurtaft656@gmail.com[Email] • htt
 
 *Homelab*
 
-* Currently hosting: Internal DNS Server with Bind9, File Server using NFSv4 and Filebrowser, Webserver and Reverse Proxy with Nginx, and Mailserver using postfix and dovecot.
+* Hosting the following services:
+** Website and Reverse Proxy with Nginx
+** DNS Server with Bind9
+** Jellyfin Server
+** NAS with NFSv4 and Filebrowser
 * Utilized FreeBSD hardening and FreeBSD jails to create a secure computing environment
+
+*Backup and Restore*
+
+* C# .NET application utilizing WinForms to create GUI front end for user profile backup and restore application
+* Robocopy backend for efficient multi-threaded file transfer
+* Utilizes UAC to back up/restore any profile on the system
 
 === Experience
 
@@ -35,8 +47,6 @@ Mobile: Available Upon Request • mailto:arthurtaft656@gmail.com[Email] • htt
 * Assisted in multiple club infrastructure upgrades, improving capabilities for hands-on activities.
 * Co-lead 2025 Beginner Track, enabling new students to gain vital hands-on experience with Cybersecurity.
 
-[%unbreakable]
---
 [cols="<,>", frame=none, grid=none]
 |===
 | *IT Help Desk Specialist* | *June 2026 -- Present*
@@ -46,10 +56,7 @@ Mobile: Available Upon Request • mailto:arthurtaft656@gmail.com[Email] • htt
 * Assisted in developing new documentation system, averaged creation of 3 new articles per week.
 * Developed PowerShell scripts and .NET Applications for automation and efficiency, deployed via Microsoft Intune.
 * Updated training materials and member of hiring committee for new technicians.
---
 
-[%unbreakable]
---
 [cols="<,>", frame=none, grid=none]
 |===
 | *IT Help Desk Technician* | *November 2024 -- August 2025*
@@ -59,4 +66,3 @@ Mobile: Available Upon Request • mailto:arthurtaft656@gmail.com[Email] • htt
 * Monitored ticket queue, personally reviewing all tickets and resolving an average of 3 tickets per week. Took initiative in answering 4-5 phone calls per day.
 * Developed and deployed a script to automate transfer of user files, increasing efficiency by over 50%.
 * Actively assisted walk-in patrons, and strove to resolve user issues in under 10 minutes when possible. All other issues were resolved in under 1 hour.
---
