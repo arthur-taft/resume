@@ -8,13 +8,6 @@ Arthur Taft <arthurtaft656@gmail.com>
 [.center]
 Mobile: Available Upon Request • mailto:arthurtaft656@gmail.com[Email] • https://www.linkedin.com/in/arthur-taft[LinkedIn] • https://github.com/arthur-taft[GitHub]
 
-=== Summary
-
-* Diversified experience troubleshooting Microsoft Windows, macOS, Linux, FreeBSD, and other Unix-based operating systems.
-* Knowledgeable in: HTTP(S), TCP/UDP, LAN, WAN, VLAN, SSH, RDP, SSL, DNS, NAT, Bash, PowerShell, pfSense, opnSense, postfix, dovecot, Microsoft Office, and Jira.
-* Experienced in interpersonal communication, with an emphasis in clarity and client satisfaction.
-* Detail-oriented and organized, with the ability to manage multiple tasks in a time-efficient and effective manner.
-
 === Education
 
 [cols="<,>", frame=none, grid=none]
@@ -23,9 +16,6 @@ Mobile: Available Upon Request • mailto:arthurtaft656@gmail.com[Email] • htt
 2+| _Southern Utah University_, Cedar City, UT
 |===
 
-* SUU Cybersecurity Club
-* Key Courses: Object Oriented Programming, Web Development, Data Communications and Networking, Database Design and Management, Systems Security
-
 === Projects
 
 *Homelab*
@@ -33,23 +23,36 @@ Mobile: Available Upon Request • mailto:arthurtaft656@gmail.com[Email] • htt
 * Currently hosting: Internal DNS Server with Bind9, File Server using NFSv4 and Filebrowser, Webserver and Reverse Proxy with Nginx, and Mailserver using postfix and dovecot.
 * Utilized FreeBSD hardening and FreeBSD jails to create a secure computing environment
 
-*Custom Scripts*
-
-* Wrote a file backup and restore script to increase efficiency in moving users to new workstations.
-* Wrote custom scripts to build packages from source on Gentoo Linux and FreeBSD.
-
 === Experience
 
-*SUU Cybersecurity Club*
+[cols="<,>", frame=none, grid=none]
+|===
+| *Cybersecurity Club* | *August 2024 -- Present*
+2+| _Southern Utah University_, Cedar City, UT
+|===
 
-* Attended every meeting for the 2024-2025 school year, was an officer for the 2025-2026 school year, and Club President for the 2026-2027 school year, participated in 3 CTF events, member of the NCAE Cyber Games team.
-* Gave a presentation on Gentoo Linux and walked club members through the install process step-by-step. Enabled club members to learn more about Linux.
+* Active member, officer, and president during 2024, 2025, and 2026 respectively.
+* Assisted in multiple club infrastructure upgrades, improving capabilities for hands-on activities.
+* Co-lead 2025 Beginner Track, enabling new students to gain vital hands-on experience with Cybersecurity.
 
 [%unbreakable]
 --
 [cols="<,>", frame=none, grid=none]
 |===
-| *IT Help Desk Technician* | *November 2024 – August 2025, May 2026 - Present*
+| *IT Help Desk Specialist* | *June 2026 -- Present*
+2+| _Southern Utah University_, Cedar City, UT
+|===
+
+* Assisted in developing new documentation system, averaged creation of 3 new articles per week.
+* Developed PowerShell scripts and .NET Applications for automation and efficiency, deployed via Microsoft Intune.
+* Updated training materials and member of hiring committee for new technicians.
+--
+
+[%unbreakable]
+--
+[cols="<,>", frame=none, grid=none]
+|===
+| *IT Help Desk Technician* | *November 2024 -- August 2025*
 2+| _Southern Utah University_, Cedar City, UT
 |===
 
