@@ -7,8 +7,9 @@ role:
   right:
     align: right
 page:
-  margin: [0.5in, 0.5in, 0.5in, 0.5in]
+  margin: [0.10in, 0.25in, 0.15in, 0.25in]
 base:
+  text_align: left
   line_height: 1.15
 heading:
   margin_top: 0.09in

@@ -18,24 +18,33 @@ Mobile: Available Upon Request • mailto:arthurtaft656@gmail.com[Email] • htt
 2+| _Southern Utah University_, Cedar City, UT
 |===
 
-=== Projects
+=== Skills
 
-*Homelab*
-
-* Hosting the following services:
-** Website and Reverse Proxy with Nginx
-** DNS Server with Bind9
-** Jellyfin Server
-** NAS with NFSv4 and Filebrowser
-* Utilized FreeBSD hardening and FreeBSD jails to create a secure computing environment
-
-*Backup and Restore*
-
-* C# .NET application utilizing WinForms to create GUI front end for user profile backup and restore application
-* Robocopy backend for efficient multi-threaded file transfer
-* Utilizes UAC to back up/restore any profile on the system
+*Operating Systems:* Linux (6 years, primary OS) • Windows • macOS • FreeBSD +
+*Scripting & Automation:* Bash (5 years) • Python (5 years) • PowerShell (2 years) • Make +
+*Systems & Services:* Nginx • Bind9 DNS • NFSv4 • Git • GitHub • Jira • Confluence
 
 === Experience
+
+[cols="<,>", frame=none, grid=none]
+|===
+| *IT Help Desk Specialist* | *June 2026 -- Present*
+2+| _Southern Utah University_, Cedar City, UT
+|===
+
+* Built, packaged, and deployed applications and PowerShell automation utilizing Microsoft Intune.
+* Assisted in developing new documentation system, authoring an average of 3 new articles per week.
+* Updated technician training materials and serve on the hiring committee for new technicians.
+
+[cols="<,>", frame=none, grid=none]
+|===
+| *IT Help Desk Technician* | *November 2024 -- August 2025*
+2+| _Southern Utah University_, Cedar City, UT
+|===
+
+* Trained and assisted faculty, staff, and students with Windows and macOS computers, mobile devices, printers, projectors, and other peripherals; resolving most walk-in issues in under 10 minutes and all others within 1 hour.
+* Assisted with configuration, imaging, and deployment of new computer systems, enrolling devices into campus device management.
+* Logged, tracked, prioritized, and documented requests in Jira; escalating complex network and infrastructure issues with clear, detailed notes.
 
 [cols="<,>", frame=none, grid=none]
 |===
@@ -44,25 +53,18 @@ Mobile: Available Upon Request • mailto:arthurtaft656@gmail.com[Email] • htt
 |===
 
 * Active member, officer, and president during 2024, 2025, and 2026 respectively.
-* Assisted in multiple club infrastructure upgrades, improving capabilities for hands-on activities.
-* Co-lead 2025 Beginner Track, enabling new students to gain vital hands-on experience with Cybersecurity.
+* Set up and deployed production services supporting club infrastructure and hands-on activities.
+* Authored Windows and Linux hardening scripts used by the club's competition team.
+* Completed two overhauls of club documentation; co-led the 2025 Beginner Track, trained new students in hands-on cybersecurity fundamentals.
 
-[cols="<,>", frame=none, grid=none]
-|===
-| *IT Help Desk Specialist* | *June 2026 -- Present*
-2+| _Southern Utah University_, Cedar City, UT
-|===
+=== Projects
 
-* Assisted in developing new documentation system, averaged creation of 3 new articles per week.
-* Developed PowerShell scripts and .NET Applications for automation and efficiency, deployed via Microsoft Intune.
-* Updated training materials and member of hiring committee for new technicians.
+*Homelab*
 
-[cols="<,>", frame=none, grid=none]
-|===
-| *IT Help Desk Technician* | *November 2024 -- August 2025*
-2+| _Southern Utah University_, Cedar City, UT
-|===
+* Installed, managed, and maintained multiple Linux and FreeBSD servers and services: Nginx web server and reverse proxy, Bind9 internal DNS, and a NAS using NFSv4 and Filebrowser.
+* Automated website build and deployment with a Makefile, Bash, and Python toolchain.
 
-* Monitored ticket queue, personally reviewing all tickets and resolving an average of 3 tickets per week. Took initiative in answering 4-5 phone calls per day.
-* Developed and deployed a script to automate transfer of user files, increasing efficiency by over 50%.
-* Actively assisted walk-in patrons, and strove to resolve user issues in under 10 minutes when possible. All other issues were resolved in under 1 hour.
+*Backup and Restore*
+
+* C# .NET application utilizing WinForms to create GUI front end for user profile backup and restore application.
+* Robocopy backend for efficient multi-threaded file transfer; utilizes UAC to back up or restore any profile on the system.
