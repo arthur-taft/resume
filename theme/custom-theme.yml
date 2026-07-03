@@ -10,21 +10,25 @@ page:
   margin: [0.10in, 0.25in, 0.15in, 0.25in]
 base:
   text_align: left
-  line_height: 1.15
+  font_size: 10
+  line_height: 1.08
 heading:
-  margin_top: 0.09in
-  margin_bottom: 0.05in
+  margin_top: 0.045in
+  margin_bottom: 0.03in
   h2:
     align: center
     margin_top: 0in
+    font_size: 17
+  h3:
+    font_size: 13
 table:
   cell_padding: 0
 block:
   margin_bottom: 0.03in
 prose:
-  margin_bottom: 0.09in
+  margin_bottom: 0.055in
 list:
-  item_spacing: 0.02in
+  item_spacing: 0.005in
 thematic_break:
   border_color: '333333'
   border_style: solid

@@ -1,4 +1,4 @@
-= Arthur Taft - Public Resume
+= Arthur Taft - Sysadmin Resume
 Arthur Taft <arthurtaft656@gmail.com>
 :!showtitle:
 :nofooter:
@@ -34,7 +34,7 @@ Mobile: Available Upon Request • mailto:arthurtaft656@gmail.com[Email] • htt
 
 * Built, packaged, and deployed applications and PowerShell automation utilizing Microsoft Intune.
 * Assisted in developing new documentation system, authoring an average of 3 new articles per week.
-* Updated technician training materials and serve on the hiring committee for new technicians.
+* Updated technician training materials and served on the hiring committee for new technicians.
 
 [cols="<,>", frame=none, grid=none]
 |===
@@ -57,14 +57,28 @@ Mobile: Available Upon Request • mailto:arthurtaft656@gmail.com[Email] • htt
 * Authored Windows and Linux hardening scripts used by the club's competition team.
 * Completed two overhauls of club documentation; co-led the 2025 Beginner Track, trained new students in hands-on cybersecurity fundamentals.
 
+[cols="<,>", frame=none, grid=none]
+|===
+| *Rides Coordinator* | *March 2022 -- November 2024*
+2+| _Lagoon Amusement Park_, Farmington, UT
+|===
+
+* Promoted twice in under two years; supervised and coordinated ride operations staff while delivering safety-critical customer service in a high-volume environment.
+
 === Projects
 
 *Homelab*
 
 * Installed, managed, and maintained multiple Linux and FreeBSD servers and services: Nginx web server and reverse proxy, Bind9 internal DNS, and a NAS using NFSv4 and Filebrowser.
+* Migrated web infrastructure into FreeBSD jails, managing ZFS datasets and snapshots and configuring VNET networking.
 * Automated website build and deployment with a Makefile, Bash, and Python toolchain.
 
 *Backup and Restore*
 
 * C# .NET application utilizing WinForms to create GUI front end for user profile backup and restore application.
 * Robocopy backend for efficient multi-threaded file transfer; utilizes UAC to back up or restore any profile on the system.
+
+=== Certifications, Training & Honors
+
+*License and Honors:* Technician Class Amateur Radio License, FCC (2025) • Eagle Scout, Scouts BSA (2024) +
+*Self-study:* Hack The Box Academy -- Information Security Foundations skill path; Introduction to Active Directory, macOS Fundamentals, and Network Traffic Analysis modules +
