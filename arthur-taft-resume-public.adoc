@@ -6,7 +6,7 @@ Arthur Taft <arthurtaft656@gmail.com>
 == Arthur Taft
 
 [.center]
-Mobile: Available Upon Request • mailto:arthurtaft656@gmail.com[Email] • https://www.linkedin.com/in/arthur-taft[LinkedIn] • https://github.com/arthur-taft[GitHub]
+Cedar City, UT • mailto:arthurtaft656@gmail.com[arthurtaft656@gmail.com] • https://www.linkedin.com/in/arthur-taft[linkedin.com/in/arthur-taft] • https://github.com/arthur-taft[github.com/arthur-taft] • https://arthurtaft.net[arthurtaft.net]
 
 '''
 
@@ -14,71 +14,68 @@ Mobile: Available Upon Request • mailto:arthurtaft656@gmail.com[Email] • htt
 
 [cols="<,>", frame=none, grid=none]
 |===
-| *BS, Cybersecurity - Minor in German* | *May 2028*
+| *B.S. in Cybersecurity, Minor in German (B2 Level)* | *May 2028*
 2+| _Southern Utah University_, Cedar City, UT
+2+| *Coursework:* System Administration I • Data Communication and Networking • Virtualization and Cloud Security
 |===
 
 === Skills
 
-*Operating Systems:* Linux (6 years, primary OS) • Windows • macOS • FreeBSD +
-*Scripting & Automation:* Bash (5 years) • Python (5 years) • PowerShell (2 years) • Make +
-*Systems & Services:* Nginx • Bind9 DNS • NFSv4 • Git • GitHub • Jira • Confluence
+*Operating Systems:* Debian • Ubuntu • Gentoo • FreeBSD • Windows Server 2022/2025 +
+*Identity & Endpoint:* Active Directory Domain Services • Microsoft Intune • Windows Autopilot +
+*Networking & Services:* Nginx • Bind9 DNS • NFSv4 • OpenVPN • WireGuard +
+*Virtualization & Storage:* Proxmox VE • FreeBSD jails • Bhyve • ZFS • AWS (EC2, VPC, S3) +
+*Scripting & Development:* Bash • Python • PowerShell • C# / .NET (WinForms) • Git +
+*Security:* Wazuh • Suricata • Windows and Linux hardening • ICS/SCADA protocols (Modbus, DNP3, MQTT)
 
 === Experience
 
 [cols="<,>", frame=none, grid=none]
 |===
-| *IT Help Desk Specialist* | *June 2026 -- Present*
+| *IT Help Desk Specialist* | *June 2026 – Present*
 2+| _Southern Utah University_, Cedar City, UT
 |===
 
-* Built, packaged, and deployed applications and PowerShell automation utilizing Microsoft Intune.
-* Assisted in developing new documentation system, authoring an average of 3 new articles per week.
-* Updated technician training materials and served on the hiring committee for new technicians.
+* Built two C# .NET WinForms applications that technicians use for device wipes and reprovisioning of an existing user, reducing the user-data backup and restore process from 1–6 hours to 1 hour or less.
+* Packaged and deployed apps and PowerShell automation via Intune across a 3,400-device Windows fleet.
+* Wrote training material and behavior guidance for an internal AI agent technicians use daily to troubleshoot, search docs, and draft human-approved ticket replies; now being added to a new ticketing system.
+* Served on the hiring committee for 10 new technicians and updated their training materials.
 
 [cols="<,>", frame=none, grid=none]
 |===
-| *IT Help Desk Technician* | *November 2024 -- August 2025*
+| *IT Help Desk Technician* | *November 2024 – August 2025*
 2+| _Southern Utah University_, Cedar City, UT
 |===
 
-* Trained and assisted faculty, staff, and students with Windows and macOS computers, mobile devices, printers, projectors, and other peripherals; resolving most walk-in issues in under 10 minutes and all others within 1 hour.
-* Assisted with configuration, imaging, and deployment of new computer systems, enrolling devices into campus device management.
-* Logged, tracked, prioritized, and documented requests in Jira; escalating complex network and infrastructure issues with clear, detailed notes.
-
-[cols="<,>", frame=none, grid=none]
-|===
-| *Cybersecurity Club* | *August 2024 -- Present*
-2+| _Southern Utah University_, Cedar City, UT
-|===
-
-* Active member, officer, and president during 2024, 2025, and 2026 respectively.
-* Set up and deployed production services supporting club infrastructure and hands-on activities.
-* Authored Windows and Linux hardening scripts used by the club's competition team.
-* Completed two overhauls of club documentation; co-led the 2025 Beginner Track, trained new students in hands-on cybersecurity fundamentals.
-
-[cols="<,>", frame=none, grid=none]
-|===
-| *Rides Coordinator* | *March 2022 -- November 2024*
-2+| _Lagoon Amusement Park_, Farmington, UT
-|===
-
-* Promoted twice in under two years; supervised and coordinated ride operations staff while delivering safety-critical customer service in a high-volume environment.
+* Provisioned ~150 Windows devices through Windows Autopilot and Intune provisioning packages.
+* Supported faculty, staff, and students with Windows, macOS, mobile, printer, and AV issues.
+* Resolved most walk-in issues in under 10 minutes and resolved or escalated all others within 1 hour.
+* Documented and prioritized requests in Jira, escalating network/infrastructure issues with detailed notes.
 
 === Projects
 
-*Homelab*
+*Homelab* -- https://arthurtaft.net[arthurtaft.net]
 
-* Installed, managed, and maintained multiple Linux and FreeBSD servers and services: Nginx web server and reverse proxy, Bind9 internal DNS, and a NAS using NFSv4 and Filebrowser.
-* Migrated web infrastructure into FreeBSD jails, managing ZFS datasets and snapshots and configuring VNET networking.
+* Run multiple Linux and FreeBSD servers hosting an Nginx web server and reverse proxy, Bind9 internal DNS, Jellyfin media server, and multiple game servers (Minecraft, Terraria, UT 2004).
+* Migrated web infrastructure into FreeBSD jails with ZFS datasets, snapshots, and VNET networking.
 * Automated website build and deployment with a Makefile, Bash, and Python toolchain.
 
-*Backup and Restore*
+*Cybersecurity Club Infrastructure*
 
-* C# .NET application utilizing WinForms to create GUI front end for user profile backup and restore application.
-* Robocopy backend for efficient multi-threaded file transfer; utilizes UAC to back up or restore any profile on the system.
+* Deployed and maintain a Proxmox environment for ~25 students hosting the club website, OpenVPN and WireGuard servers, and a Debian, OPNsense, and Windows Server 2022 business network for hands-on labs.
+* Built the competition team's practice environment from the Western Regional CCDC archive and authored the Windows and Linux hardening scripts the team uses.
 
-=== Certifications, Training & Honors
+=== Leadership & Competitions
 
-*License and Honors:* Technician Class Amateur Radio License, FCC (2025) • Eagle Scout, Scouts BSA (2024) +
-*Self-study:* Hack The Box Academy -- Information Security Foundations skill path; Introduction to Active Directory, macOS Fundamentals, and Network Traffic Analysis modules +
+[cols="<,>", frame=none, grid=none]
+|===
+| *President, Cybersecurity Club* | *August 2024 – Present*
+2+| _Southern Utah University_, Cedar City, UT -- Officer (2025), President (2026)
+|===
+
+* Captained a 6-person team at the DOE CyberForce Competition (Nov. 2026) as SCADA, SIEM, IDS, and Linux lead; used Wazuh, Suricata, and Python to identify red-team MQTT traffic targeting power generation.
+* Co-led the 2025 Beginner Track for ~15 new students and led two overhauls of club documentation.
+
+=== Certifications & Honors
+
+Microsoft Applied Skills: Administer AD DS (2026) • FCC Amateur Radio Technician (2025) • Eagle Scout (2024)
